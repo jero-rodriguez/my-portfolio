@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto: Reingeniería de Notificaciones | Jerónimo Rodríguez González</title>
+    <meta name="description"
+        content="Detalles del proyecto de reingeniería del sistema de notificaciones de proveedores en HBX Group, utilizando Kafka, Redis y Java Spring Boot.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="index.html#inicio" class="logo">JRG</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#sobre-mi">Sobre Mí</a></li>
+                <li><a href="index.html#proyectos">Proyectos</a></li>
+                <li><a href="index.html#curriculum">Currículum</a></li>
+                <li><a href="index.html#blog">Blog</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Detalles del Proyecto -->
+    <section id="proyecto-detalle">
+        <div class="project-header">
+            <h1>Reingeniería de Notificaciones</h1>
+            <p class="subtitle">Arquitectura basada en eventos para procesar millones de notificaciones de proveedores
+                en HBX Group.</p>
+            <div class="project-meta">
+                <span><strong>Rol:</strong> Senior Software Engineer / Tech Lead</span>
+                <span><strong>Fecha:</strong> 2022 - Actualidad</span>
+                <span><strong>Tecnologías:</strong> Java, Spring Boot, Kafka, Redis, Kubernetes, AWS</span>
+            </div>
+        </div>
+
+        <div class="project-content-grid">
+            <div class="main-content">
+                <h2>Contexto y Desafío</h2>
+                <p>El sistema de notificaciones anterior se basaba en una arquitectura monolítica que presentaba serios
+                    desafíos de escalabilidad y latencia. Con un volumen creciente de millones de notificaciones diarias
+                    de proveedores, el sistema sufría retrasos significativos, afectando la sincronización de inventario
+                    y precios, lo que resultaba en pérdidas de negocio y una mala experiencia para el partner.</p>
+
+                <h2>Solución Implementada</h2>
+                <p>Lideré la reingeniería completa del sistema, migrando hacia una arquitectura distribuida y orientada
+                    a eventos. La nueva solución se diseñó para ser altamente escalable, resiliente y observable desde
+                    cero.</p>
+                <ul>
+                    <li><strong>Procesamiento Asíncrono:</strong> Se introdujo Apache Kafka como bus de eventos central
+                        para desacoplar los productores de notificaciones de los consumidores. Esto permitió procesar
+                        los mensajes de forma asíncrona y absorber picos de carga sin degradar el rendimiento.</li>
+                    <li><strong>Microservicios:</strong> Se descompuso el monolito en un conjunto de microservicios
+                        especializados (recepción, validación, enriquecimiento, distribución), cada uno desplegado de
+                        forma independiente en Kubernetes.</li>
+                    <li><strong>Caché de Alto Rendimiento:</strong> Se implementó Redis para cachear datos de sesión y
+                        metadatos de proveedores, reduciendo drásticamente la latencia en las operaciones de
+                        enriquecimiento de datos.</li>
+                    <li><strong>Observabilidad:</strong> Se integró un stack de monitorización con Opensearch,
+                        Prometheus y Grafana para obtener visibilidad en tiempo real del flujo de mensajes, el
+                        rendimiento de los servicios y la detección proactiva de anomalías.</li>
+                </ul>
+
+                <h2>Resultados Obtenidos</h2>
+                <p>La nueva arquitectura no solo resolvió los problemas de escalabilidad, sino que también aportó
+                    beneficios estratégicos:</p>
+                <ul>
+                    <li>Reducción del tiempo de procesamiento de notificaciones de más de 15 minutos a menos de 5
+                        segundos.</li>
+                    <li>Capacidad para escalar horizontalmente para soportar un crecimiento de 10x en el volumen de
+                        mensajes.</li>
+                    <li>Tasa de errores reducida en un 95% gracias a patrones de reintentos y colas de mensajes muertos
+                        (DLQ).</li>
+                    <li>Mejora en la agilidad del desarrollo, permitiendo entregar nuevas funcionalidades en ciclos
+                        mucho más cortos.</li>
+                </ul>
+            </div>
+            <div class="sidebar">
+                <div class="tech-stack-box">
+                    <h3>Stack Tecnológico</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java 11/17</span>
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">Apache Kafka</span>
+                        <span class="skill-tag">Redis</span>
+                        <span class="skill-tag">Kubernetes</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">AWS (EKS, S3, RDS)</span>
+                        <span class="skill-tag">Opensearch</span>
+                        <span class="skill-tag">Jenkins</span>
+                        <span class="skill-tag">TDD</span>
+                    </div>
+                </div>
+                <a href="index.html#proyectos" class="btn"
+                    style="width: 100%; text-align: center; margin-top: 2rem;">Volver a Proyectos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Jerónimo Rodríguez González. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Script para el menú móvil -->
+    <script>
+        document.getElementById('mobile-menu').addEventListener('click', function () {
+            document.getElementById('nav-links').classList.toggle('active');
+        });
+
+        // Cerrar menú al hacer click en un enlace
+        const links = document.querySelectorAll('.nav-links a');
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('nav-links').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+
+</html>

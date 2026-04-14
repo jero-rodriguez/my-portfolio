@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto: Migración Cloud a AWS | Jerónimo Rodríguez González</title>
+    <meta name="description"
+        content="Detalles del proyecto de migración de servicios críticos de un entorno On-Premise a la nube de AWS con cero tiempo de inactividad.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="index.html#inicio" class="logo">JRG</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#sobre-mi">Sobre Mí</a></li>
+                <li><a href="index.html#proyectos">Proyectos</a></li>
+                <li><a href="index.html#curriculum">Currículum</a></li>
+                <li><a href="index.html#blog">Blog</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Detalles del Proyecto -->
+    <section id="proyecto-detalle">
+        <div class="project-header">
+            <h1>Migración Cloud On-Premise a AWS</h1>
+            <p class="subtitle">Estrategia y ejecución de migración de servicios críticos con cero tiempo de
+                inactividad, implementando infraestructuras escalables en AWS.</p>
+            <div class="project-meta">
+                <span><strong>Rol:</strong> Java Senior Developer</span>
+                <span><strong>Fecha:</strong> 2017 - 2019</span>
+                <span><strong>Tecnologías:</strong> AWS, Terraform, Jenkins, Java, Spring Boot</span>
+            </div>
+        </div>
+
+        <div class="project-content-grid">
+            <div class="main-content">
+                <h2>Contexto y Desafío</h2>
+                <p>La infraestructura On-Premise de Hotelbeds para varios servicios clave estaba llegando al límite de
+                    su capacidad. Los altos costes de mantenimiento, la falta de elasticidad para gestionar picos de
+                    demanda y los largos ciclos de despliegue manual representaban un freno para la innovación y la
+                    agilidad del negocio. El principal desafío era migrar estas aplicaciones a AWS sin interrumpir el
+                    servicio (cero downtime).</p>
+
+                <h2>Solución Implementada</h2>
+                <p>Como parte del equipo de migración, participé en la definición y ejecución de una estrategia por
+                    fases que garantizó una transición suave y segura.</p>
+                <ul>
+                    <li><strong>Infraestructura como Código (IaC):</strong> Se utilizó Terraform para definir y
+                        provisionar toda la infraestructura en AWS (VPCs, Subnets, EC2, RDS, ELB). Esto aseguró la
+                        consistencia entre entornos y permitió la automatización completa del aprovisionamiento.</li>
+                    <li><strong>Estrategia de Migración "Blue/Green":</strong> Para lograr el objetivo de cero downtime,
+                        se implementó un patrón de despliegue Blue/Green. Se replicó el entorno de producción (Green) en
+                        AWS (Blue). Una vez validado el nuevo entorno, el tráfico se desvió gradualmente mediante
+                        balanceadores de carga.</li>
+                    <li><strong>Automatización de CI/CD:</strong> Se crearon pipelines en Jenkins para automatizar la
+                        compilación, las pruebas y el despliegue de las aplicaciones en los nuevos entornos de AWS,
+                        reduciendo drásticamente el riesgo de errores manuales.</li>
+                    <li><strong>Optimización Post-Migración:</strong> Tras la migración inicial ("Lift and Shift"), se
+                        inició un proceso de refactorización para adaptar las aplicaciones a un modelo más nativo de la
+                        nube, adoptando servicios gestionados como RDS y S3 para mejorar la eficiencia y reducir la
+                        carga operativa.</li>
+                </ul>
+
+                <h2>Resultados Obtenidos</h2>
+                <p>La migración a AWS fue un éxito rotundo, transformando la capacidad operativa y tecnológica de la
+                    compañía:</p>
+                <ul>
+                    <li>Reducción de los costes operativos de infraestructura en un 40% anual.</li>
+                    <li>Mejora de la disponibilidad del servicio, alcanzando un uptime del 99.99%.</li>
+                    <li>Disminución del tiempo de despliegue de nuevas versiones de varios días a menos de una hora.
+                    </li>
+                    <li>Capacidad de escalar la infraestructura dinámicamente para soportar campañas de marketing y
+                        picos de tráfico estacionales sin intervención manual.</li>
+                </ul>
+            </div>
+            <div class="sidebar">
+                <div class="tech-stack-box">
+                    <h3>Stack Tecnológico</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">AWS (EC2, S3, RDS, ELB)</span>
+                        <span class="skill-tag">Terraform</span>
+                        <span class="skill-tag">Jenkins</span>
+                        <span class="skill-tag">Java 8</span>
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Ansible</span>
+                    </div>
+                </div>
+                <a href="index.html#proyectos" class="btn"
+                    style="width: 100%; text-align: center; margin-top: 2rem;">Volver a Proyectos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Jerónimo Rodríguez González. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Script para el menú móvil -->
+    <script>
+        document.getElementById('mobile-menu').addEventListener('click', function () {
+            document.getElementById('nav-links').classList.toggle('active');
+        });
+
+        // Cerrar menú al hacer click en un enlace
+        const links = document.querySelectorAll('.nav-links a');
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('nav-links').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+
+</html>
