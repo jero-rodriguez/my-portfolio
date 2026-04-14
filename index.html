@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jerónimo Rodríguez González | Senior Software Engineer</title>
+    <meta name="description" content="Portfolio digital de Jerónimo Rodríguez González, Senior Software Engineer con experiencia en Java, Spring Boot, AWS y arquitecturas cloud.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="#inicio" class="logo">JRG</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#curriculum">Currículum</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Inicio -->
+    <section id="inicio">
+        <div class="hero-content">
+            <h1>Jerónimo Rodríguez González</h1>
+            <h2>Senior Software Engineer & Cloud Architect</h2>
+            <div>
+                <a href="#proyectos" class="btn">Ver Proyectos</a>
+                <a href="#contacto" class="btn btn-outline" style="margin-left: 10px;">Contactar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Mí -->
+    <section id="sobre-mi">
+        <h2 class="section-title">Sobre Mí</h2>
+        <div class="about-grid">
+            <div class="about-image-container">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80" alt="Jerónimo Rodríguez González" class="profile-img">
+            </div>
+            
+            <div class="about-text">
+                <p>Soy un <strong>Senior Software Engineer</strong> con sólida experiencia en el diseño y desarrollo de arquitecturas complejas y soluciones cloud. A lo largo de mi trayectoria he liderado equipos multidisciplinares, gestionado arquitecturas de soluciones y optimizado el rendimiento y la deuda técnica en entornos de alta exigencia.</p>
+                
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <h3>Backend & Lenguajes</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Java (Spring Boot)</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">PL/SQL</span>
+                            <span class="skill-tag">c/AL</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Infraestructura & DevOps</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">GCP</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Kubernetes</span>
+                            <span class="skill-tag">Jenkins / Bamboo</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Datos & Mensajería</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Kafka</span>
+                            <span class="skill-tag">Redis</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">Opensearch / Elasticsearch</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience">
+                <h3 style="color: var(--primary-color); margin-bottom: 1.5rem;">Experiencia Destacada</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="date">Agosto 2022 - Actualidad</span>
+                        <h4>Senior Software Engineer | HBX Group</h4>
+                        <p>Reingeniería del área de notificaciones de proveedores y parte del Partner Portal. Gestión de equipos, backlog de sprints y arquitectura de soluciones utilizando Java 11, Spring Boot, Kafka, AWS y Kubernetes.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">Mayo 2019 - Agosto 2022</span>
+                        <h4>Java Software Engineer | Hotelbeds</h4>
+                        <p>Desarrollo en Apitude & Client APIs con enfoque en TDD, optimización de rendimiento y resolución de deuda técnica en entornos AWS y GCP.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">Julio 2017 - Junio 2019</span>
+                        <h4>Java Senior Developer | SM2 Software & Services</h4>
+                        <p>Migración de servicios de On-Premise a AWS Cloud y gestión de resolución de incidencias para Hotelbeds.</p>
+                    </div>
+                </div>
+
+                <h3 style="color: var(--primary-color); margin-bottom: 1.5rem; margin-top: 2rem;">Educación</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="date">2025 - Actualidad</span>
+                        <h4>CFGS Desarrollo de Aplicaciones Multiplataforma</h4>
+                        <p>IES San Juan Bosco</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Proyectos -->
+    <section id="proyectos">
+        <h2 class="section-title">Proyectos</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Reingeniería de Notificaciones">
+                </div>
+                <div class="project-info">
+                    <h3>Reingeniería de Notificaciones</h3>
+                    <p>Arquitectura basada en eventos usando Kafka, Redis y Java Spring Boot para procesar millones de notificaciones de proveedores en HBX Group.</p>
+                    <a href="#" class="btn btn-outline">Ver Detalles</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="Migración Cloud On-Premise a AWS">
+                </div>
+                <div class="project-info">
+                    <h3>Migración Cloud On-Premise a AWS</h3>
+                    <p>Estrategia y ejecución de migración de servicios críticos con cero tiempo de inactividad, implementando infraestructuras escalables en AWS.</p>
+                    <a href="#" class="btn btn-outline">Ver Detalles</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Apitude & Client APIs">
+                </div>
+                <div class="project-info">
+                    <h3>Apitude & Client APIs</h3>
+                    <p>Desarrollo y optimización de APIs B2B de alto rendimiento enfocadas en TDD y clean code para la industria de viajes.</p>
+                    <a href="#" class="btn btn-outline">Ver Detalles</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Currículum -->
+    <section id="curriculum">
+        <h2 class="section-title" style="margin-bottom: 1rem; color: var(--primary-color);">Currículum Vitae</h2>
+        <p>Puedes revisar mi perfil completo y mi trayectoria profesional descargando mi CV.</p>
+        <div class="cv-download">
+            <a href="https://europa.eu/europass/eportfolio/api/eprofile/shared-profile/jeronimo-rodriguez+gonzalez/0870af4c-ab1c-4819-9637-e837a8350966?view=html" target="_blank" class="btn">Ver Perfil en Europass</a>
+            <a href="#" class="btn btn-outline">Descargar PDF</a>
+        </div>
+    </section>
+
+    <!-- Sección Blog -->
+    <section id="blog">
+        <h2 class="section-title">Blog</h2>
+        <div class="blog-grid">
+            <article class="blog-post">
+                <span class="date">14 Abril 2026</span>
+                <h3>Migrando arquitecturas monolíticas a microservicios en AWS</h3>
+                <p>Un análisis sobre las lecciones aprendidas durante la transición de sistemas legacy hacia infraestructuras modernas y escalables.</p>
+                <a href="#">Leer más &rarr;</a>
+            </article>
+            <article class="blog-post">
+                <span class="date">28 Marzo 2026</span>
+                <h3>Patrones de resiliencia con Apache Kafka</h3>
+                <p>Cómo implementar arquitecturas orientadas a eventos robustas utilizando Kafka para asegurar la integridad de los datos.</p>
+                <a href="#">Leer más &rarr;</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto">
+        <h2 class="section-title">Contacto</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>¿Hablamos?</h3>
+                <p>Actualmente estoy abierto a nuevas oportunidades y colaboraciones técnicas.</p>
+                <p>Puedes contactarme a través de este formulario o mediante mis redes sociales profesionales.</p>
+                
+                <div class="social-links">
+                    <a href="#" title="LinkedIn" aria-label="LinkedIn">in</a>
+                    <a href="#" title="GitHub" aria-label="GitHub">gh</a>
+                    <a href="#" title="Twitter" aria-label="Twitter">tw</a>
+                </div>
+            </div>
+            
+            <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Formulario enviado (simulación)');">
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="subject">Asunto</label>
+                    <input type="text" id="subject" name="subject" required placeholder="Motivo de contacto">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="¿En qué te puedo ayudar?"></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Jerónimo Rodríguez González. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Script para el menú móvil -->
+    <script>
+        document.getElementById('mobile-menu').addEventListener('click', function() {
+            document.getElementById('nav-links').classList.toggle('active');
+        });
+
+        // Cerrar menú al hacer click en un enlace
+        const links = document.querySelectorAll('.nav-links a');
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('nav-links').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
