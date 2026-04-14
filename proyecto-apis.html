@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto: Apitude & Client APIs | Jerónimo Rodríguez González</title>
+    <meta name="description"
+        content="Detalles sobre el desarrollo y optimización de APIs B2B de alto rendimiento para la industria de viajes, con foco en TDD y Clean Code.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="index.html#inicio" class="logo">JRG</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#sobre-mi">Sobre Mí</a></li>
+                <li><a href="index.html#proyectos">Proyectos</a></li>
+                <li><a href="index.html#curriculum">Currículum</a></li>
+                <li><a href="index.html#blog">Blog</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Detalles del Proyecto -->
+    <section id="proyecto-detalle">
+        <div class="project-header">
+            <h1>Apitude & Client APIs</h1>
+            <p class="subtitle">Desarrollo y optimización de APIs B2B de alto rendimiento enfocadas en TDD y clean code
+                para la industria de viajes.</p>
+            <div class="project-meta">
+                <span><strong>Rol:</strong> Java Software Engineer</span>
+                <span><strong>Fecha:</strong> 2019 - 2022</span>
+                <span><strong>Tecnologías:</strong> Java, Spring Boot, TDD, GCP, AWS, Redis</span>
+            </div>
+        </div>
+
+        <div class="project-content-grid">
+            <div class="main-content">
+                <h2>Contexto y Desafío</h2>
+                <p>Las APIs de Apitude y Client APIs son el núcleo del negocio B2B de Hotelbeds, sirviendo a miles de
+                    clientes en todo el mundo para la búsqueda y reserva de productos de viaje. El principal desafío era
+                    mantener un alto rendimiento y disponibilidad bajo una carga de peticiones masiva, al mismo tiempo
+                    que se reducía la deuda técnica acumulada y se aceleraba la entrega de nuevas funcionalidades.</p>
+
+                <h2>Solución Implementada</h2>
+                <p>Mi trabajo se centró en mejorar la calidad, el rendimiento y la mantenibilidad del código base a
+                    través de varias iniciativas clave:</p>
+                <ul>
+                    <li><strong>Test-Driven Development (TDD):</strong> Fui un firme defensor de la adopción de TDD en
+                        el equipo. Desarrollé nuevas funcionalidades y refactoricé código existente escribiendo primero
+                        las pruebas (unitarias y de integración), lo que garantizó una alta cobertura y redujo
+                        drásticamente la tasa de regresiones.</li>
+                    <li><strong>Optimización de Rendimiento:</strong> Identifiqué y resolví cuellos de botella en el
+                        rendimiento de las APIs. Esto incluyó la optimización de consultas a bases de datos, la
+                        implementación de estrategias de caché con Redis para datos accedidos frecuentemente y el ajuste
+                        de la configuración de la JVM.</li>
+                    <li><strong>Clean Code y Refactoring:</strong> Dediqué una parte importante de mi tiempo a
+                        refactorizar el código heredado, aplicando principios SOLID y patrones de diseño para mejorar su
+                        legibilidad, reducir su complejidad y facilitar su mantenimiento futuro.</li>
+                    <li><strong>Resolución de Deuda Técnica:</strong> Colaboré en la creación de un backlog de deuda
+                        técnica y lideré la implementación de soluciones para los ítems más críticos, mejorando la
+                        estabilidad y seguridad de la plataforma.</li>
+                </ul>
+
+                <h2>Resultados Obtenidos</h2>
+                <p>Estas acciones tuvieron un impacto directo y medible en la calidad y el rendimiento de las APIs:</p>
+                <ul>
+                    <li>Reducción del tiempo medio de respuesta de las APIs críticas en un 60%.</li>
+                    <li>Incremento de la cobertura de código con pruebas automáticas del 45% a más del 85%.</li>
+                    <li>Disminución del número de bugs reportados en producción en un 70% en el primer año.</li>
+                    <li>Mejora de la moral y la velocidad del equipo de desarrollo al trabajar sobre una base de código
+                        más limpia y fiable.</li>
+                </ul>
+            </div>
+            <div class="sidebar">
+                <div class="tech-stack-box">
+                    <h3>Stack Tecnológico</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java 8/11</span>
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">TDD (JUnit, Mockito)</span>
+                        <span class="skill-tag">GCP / AWS</span>
+                        <span class="skill-tag">Redis</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Bamboo</span>
+                        <span class="skill-tag">Clean Code</span>
+                    </div>
+                </div>
+                <a href="index.html#proyectos" class="btn"
+                    style="width: 100%; text-align: center; margin-top: 2rem;">Volver a Proyectos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Jerónimo Rodríguez González. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Script para el menú móvil -->
+    <script>
+        document.getElementById('mobile-menu').addEventListener('click', function () {
+            document.getElementById('nav-links').classList.toggle('active');
+        });
+
+        // Cerrar menú al hacer click en un enlace
+        const links = document.querySelectorAll('.nav-links a');
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('nav-links').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+
+</html>
